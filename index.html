@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Par Défaut / By Default</title>
+  <script>
+    const langue = navigator.language.toLowerCase();
+    if (langue.startsWith("fr")) {
+      location.replace("fr/index.html");
+    } else {
+      location.replace("en/index.html");
+    }
+  </script>
+</head>
+<body>
+  <p><a href="fr/index.html" lang="fr">Français</a></p>
+  <p><a href="en/index.html" lang="en">English</a></p>
+</body>
+</html>
